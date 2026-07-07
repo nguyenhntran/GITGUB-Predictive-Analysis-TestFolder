@@ -1,0 +1,174 @@
+RUN SUMMARY
+==================================================
+
+Run name       : fit_exps12345_model2
+Model          : model2_inactivegate_fuel
+Mode           : fit
+Fit conditions : ['fig4h_1p25in_0fuel', 'fig4h_2p5in_0fuel', 'fig4h_0in_25fuel', 'fig4h_1p25in_25fuel', 'fig4h_2p5in_25fuel']
+Held-out       : None
+N starts       : 64
+Random seed    : 1
+Excel file     : data/in_vitro_ctRSD_modeling_data.xls
+Sheet          : All Data
+Results file   : results/Fig4H/fit_exps12345_model2.npz
+
+FIT PARAMETERS
+--------------------------------------------------
+k_txn           = 9.40197531e-03
+ksd             = 3.11143684e-05
+kfsd            = 1.45452065e-06
+krev            = 2.43226069e-07
+kf_rep          = 6.44219307e-06
+kRz             = 1.68542629e-01
+kfld            = 4.16382270e-01
+klk             = 2.50089149e-05
+basal_frac      = 2.57836759e-02
+
+BOUNDARY PROXIMITY CHECK
+--------------------------------------------------
+Boundary tolerance : 0.05 of log-space or linear-space range
+
+k_txn
+  Value              : 9.40197531e-03
+  Lower bound        : 9.62763757e-04
+  Upper bound        : 9.62763757e-02
+  Distance to lower  : 0.4948
+  Distance to upper  : 0.5052
+  Status             : not within 5% of bound
+
+ksd
+  Value              : 3.11143684e-05
+  Lower bound        : 9.97801643e-07
+  Upper bound        : 9.97801643e-05
+  Distance to lower  : 0.7470
+  Distance to upper  : 0.2530
+  Status             : not within 5% of bound
+
+kfsd
+  Value              : 1.45452065e-06
+  Lower bound        : 2.29972555e-07
+  Upper bound        : 2.29972555e-05
+  Distance to lower  : 0.4005
+  Distance to upper  : 0.5995
+  Status             : not within 5% of bound
+
+krev
+  Value              : 2.43226069e-07
+  Lower bound        : 1.42705205e-07
+  Upper bound        : 1.42705205e-05
+  Distance to lower  : 0.1158
+  Distance to upper  : 0.8842
+  Status             : not within 5% of bound
+
+kf_rep
+  Value              : 6.44219307e-06
+  Lower bound        : 4.77116458e-07
+  Upper bound        : 4.77116458e-05
+  Distance to lower  : 0.5652
+  Distance to upper  : 0.4348
+  Status             : not within 5% of bound
+
+kRz
+  Value              : 1.68542629e-01
+  Lower bound        : 4.06799972e-03
+  Upper bound        : 4.06799972e-01
+  Distance to lower  : 0.8087
+  Distance to upper  : 0.1913
+  Status             : not within 5% of bound
+
+kfld
+  Value              : 4.16382270e-01
+  Lower bound        : 1.46381274e-01
+  Upper bound        : 1.46381274e+01
+  Distance to lower  : 0.2270
+  Distance to upper  : 0.7730
+  Status             : not within 5% of bound
+
+klk
+  Value              : 2.50089149e-05
+  Lower bound        : 6.98976431e-06
+  Upper bound        : 1.00000000e-02
+  Distance to lower  : 0.1754
+  Distance to upper  : 0.8246
+  Status             : not within 5% of bound
+
+basal_frac
+  Value              : 2.57836759e-02
+  Lower bound        : 1.00000000e-10
+  Upper bound        : 1.00000000e+00
+  Distance to lower  : 0.0258
+  Distance to upper  : 0.9742
+  Status             : near lower bound
+
+FIT STATISTICS
+--------------------------------------------------
+Best cost (0.5 * SSE) = 1.52998928e-02
+Best SSE (normalized) = 3.05997855e-02
+
+RMSE (per dataset)
+--------------------------------------------------
+fig4h_1p25in_0fuel        = 3.43512128e+01
+fig4h_2p5in_0fuel         = 1.56678425e+01
+fig4h_0in_25fuel          = 5.71269784e+01
+fig4h_1p25in_25fuel       = 3.81303017e+01
+fig4h_2p5in_25fuel        = 3.10365686e+01
+
+Held-out = None
+
+GLOBAL RMSE
+--------------------------------------------------
+Fit datasets : 3.39298315e-03
+All datasets : 3.39298315e-03
+
+DATASET WINDOWS
+--------------------------------------------------
+fig4h_1p25in_0fuel
+  Type        : fitted
+  IN          : 1.25 nM
+  Fuel        : 0 nM
+  t_start     : 0.00 min
+  t_end       : 797.92 min
+  n_points    : 1042
+
+fig4h_2p5in_0fuel
+  Type        : fitted
+  IN          : 2.5 nM
+  Fuel        : 0 nM
+  t_start     : 0.00 min
+  t_end       : 347.30 min
+  n_points    : 454
+
+fig4h_0in_25fuel
+  Type        : fitted
+  IN          : 0 nM
+  Fuel        : 25 nM
+  t_start     : 0.00 min
+  t_end       : 529.58 min
+  n_points    : 692
+
+fig4h_1p25in_25fuel
+  Type        : fitted
+  IN          : 1.25 nM
+  Fuel        : 25 nM
+  t_start     : 0.00 min
+  t_end       : 227.70 min
+  n_points    : 298
+
+fig4h_2p5in_25fuel
+  Type        : fitted
+  IN          : 2.5 nM
+  Fuel        : 25 nM
+  t_start     : 0.00 min
+  t_end       : 131.10 min
+  n_points    : 172
+
+No held-out dataset because all conditions were fitted.
+
+REPORTER STEADY STATE ESTIMATES
+--------------------------------------------------
+fig4h_1p25in_0fuel        DRL0 = 490.16 nM
+fig4h_2p5in_0fuel         DRL0 = 485.56 nM
+fig4h_0in_25fuel          DRL0 = 491.59 nM
+fig4h_1p25in_25fuel       DRL0 = 487.49 nM
+fig4h_2p5in_25fuel        DRL0 = 482.60 nM
+
